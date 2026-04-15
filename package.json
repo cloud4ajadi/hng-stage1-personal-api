@@ -1,0 +1,16 @@
+{
+  "name": "stage1-personal-api",
+  "version": "1.0.0",
+  "description": "HNG DevOps Stage 1 Personal API",
+  "main": "ajadi-api.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Jamiu Olalekan Ajadi",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
